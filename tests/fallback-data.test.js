@@ -20,7 +20,7 @@ test("percentage buckets map to 1-5", () => {
 
 test("fallback content has the expected shapes", () => {
   assert.equal(fallbackContent.profile.name, "Isaac Mark");
-  assert.match(fallbackContent.profile.bio, /self-taught frontend developer/i);
+  assert.match(fallbackContent.profile.bio, /full stack developer/i);
   assert.equal(fallbackSocials.length, 4);
   assert.equal(fallbackTechnicalSkills.length, 12);
   assert.equal(fallbackProfessionalSkills.length, 5);

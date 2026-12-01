@@ -13,7 +13,8 @@ export function proficiencyFromPercentage(percent) {
 export const fallbackProfile = {
   name: "Isaac Mark",
   bio: [
-    "I'm a self-taught frontend developer with over 2 years of hands-on experience building responsive web apps using HTML, CSS, and JavaScript. I enjoy learning by doing — solving algorithmic problems and building real-world projects to deepen my understanding. Along the way, I’ve also worked with modern tools like React, Tailwind CSS, and Material UI (MUI) to create dynamic, user-friendly interfaces. Also build rest APIs servers using python and sql",
+    "I'm a full stack developer with over 2 years of hands-on experience building responsive web apps using HTML, CSS, JavaScript, React, and Python. I learn by doing — solving algorithmic problems and building real-world projects that turn ideas into working products.",
+    "Along the way, I’ve worked with modern tools like Tailwind CSS and Material UI (MUI) to create dynamic, user-friendly interfaces, and I build REST API servers using Python and SQL.",
     "This portfolio was built without frameworks to sharpen my core understanding of the web. I focused on clean structure, accessibility, and modularity. Every challenge — whether design-related or algorithmic — is an opportunity to think deeper and grow as a developer.",
   ].join("\n\n"),
   country: null,

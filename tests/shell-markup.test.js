@@ -16,7 +16,7 @@ const indexCss = readFileSync(
 );
 
 test("document shell has final metadata, landmarks, scripts, and skip link", () => {
-  assert.match(index, /<title>Isaac Mark — Web Developer<\/title>/);
+  assert.match(index, /<title>Isaac Mark — Full Stack Developer<\/title>/);
   assert.match(index, /<meta\s+name="description"[^>]*>/);
   assert.match(index, /<meta\s+property="og:title"[^>]*>/);
   assert.match(index, /<meta\s+property="og:description"[^>]*>/);
